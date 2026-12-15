@@ -1,88 +1,117 @@
-# 🚀 LeetCode Clone – Full Stack Coding Platform
+<div align="center">
 
-A full-stack LeetCode-style coding platform built using modern web technologies.  
-This project allows users to practice coding problems, submit solutions, and interact with AI-based doubt solving.
+# 💻 CodeArena-Leetcode
 
----
+### Think Logically. Code Beautifully.
 
-## 🛠 Tech Stack
+An AI-assisted full-stack coding platform for practicing DSA, executing code and preparing for technical interviews.
 
-### 🎨 Frontend
-- React.js (Vite)
-- Redux Toolkit
-- Axios
-- Tailwind CSS / DaisyUI
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-### ⚙️ Backend
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- Redis
+</div>
 
 ---
 
-## ✨ Features
+## 🚀 About the Project
 
-- 🔐 User Authentication (Login / Signup)
-- 🧠 Solve Coding Problems
-- 📜 Submission History Tracking
-- 🎥 Video Solution Section
-- 🤖 AI Doubt Solver Chat
-- 🛠 Admin Panel for Problem Management
-- ⚡ Fast API with Redis Caching
+CodeArena is an interactive coding platform where users can solve programming problems, execute code, track their progress and receive AI-assisted coding guidance.
 
----
+## ✨ Key Features
 
-## 📂 Project Structure
-leetcode-clone/
-│
-├── backend/
-│ ├── src/
-│ │ ├── controllers/
-│ │ ├── routes/
-│ │ ├── models/
-│ │ └── config/
-│ │
-│ └── package.json
-│
-├── frontend/
-│ ├── src/
-│ │ ├── components/
-│ │ ├── pages/
-│ │ └── store/
-│ │
-│ └── package.json
-│
-└── .gitignore
+- 🔐 User Authentication and Role-Based Access
+- 💻 Integrated Monaco Code Editor
+- ⚡ Code Execution and Test Case Evaluation
+- 🤖 AI-Powered Doubt Solving
+- 📊 Personalized Progress Dashboard
+- 🔍 Advanced Search and Problem Filtering
+- 🔖 Problem Bookmarking
+- 🎥 Video Editorials
+- 📜 Submission History
+- ⏱️ Coding Timer and Automatic Draft Saving
+- 🛠️ Admin Dashboard
+- 🌙 Dark and Light Mode
 
+## 🧰 Tech Stack
 
----
+| Category | Technologies |
+|----------|-------------|
+| Frontend | React.js, Vite, Tailwind CSS, DaisyUI |
+| Backend | Node.js, REST APIs |
+| State Management | Redux Toolkit |
+| Code Editor | Monaco Editor |
+| Backend Services | Redis |
+| Validation | Zod, React Hook Form |
+| Tools | Git, GitHub, VS Code |
+
+## 🌐 Supported Languages
+
+- JavaScript
+- Java
+- C++
 
 ## ⚙️ Installation & Setup
 
-### 1️⃣ Clone the Repository
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/harshguptakth/Leetcode-clone.git
-cd Leetcode-clone
-2️⃣ Install Backend Dependencies
+git clone https://github.com/harshguptakth/CodeArena-Leetcode.git
+cd CodeArena-Leetcode
+```
+
+### 2. Setup Backend
+
+```bash
 cd backend
 npm install
-3️⃣ Install Frontend Dependencies
-cd ../frontend
+```
+
+Configure the required database and API credentials in `backend/.env`.
+
+```bash
+npx -y node@22 src/index.js
+```
+
+### 3. Setup Frontend
+
+Open another terminal from the project root.
+
+```bash
+cd frontend
 npm install
-4️⃣ Run Backend Server
-cd ../backend
 npm run dev
+```
 
-Backend runs on:
+### 4. Run Application
 
-http://localhost:3000
-5️⃣ Run Frontend
-cd ../frontend
-npm run dev
+- Frontend — http://localhost:5173
+- Backend — http://localhost:3000
 
-Frontend runs on:
+## 🔮 Future Enhancements
 
-http://localhost:5173
+- Global Leaderboard
+- Daily Coding Challenges
+- Coding Streak Tracker
+- AI-Powered Code Review
+- Online Coding Contests
+
+## 👨‍💻 Author
+
+**Harsh Kumar Gupta**
+
+[GitHub Profile](https://github.com/harshguptakth)
+
+## Acknowledgements
+
+Inspired by LeetCode and developed using course-provided starter code with custom UI and functionality enhancements.
+
+---
+
+<div align="center">
+
+⭐ Star this repository if you find it useful!
+
+</div>
